@@ -12,19 +12,71 @@
     <body>
         <header>
             <input type="text" value="Wiedzmin">
+            
         </header>
         <main>
+            <form action="." method="post">
+                <label for="f_name">
+                    Nazwa gry <br>
+                </label>
+                <input type="text" id="f_name" required>
+                <br>
+                <label for="f_date">
+                    Rok wydania <br>
+                </label>
+                <input type="number" min="1900" max="2026" step="1" id="f_date" required>
+                <br>
+
+                <label for="f_genre">
+                    Gatunek <br>
+                </label>
+                <input type="text" id="f_genre" required>
+                <br>
+                <label for="f_grade">
+                    Ocena <br>
+                </label>
+                <input type="number" min="1" max="10" step="1" id="f_grade" required>
+                <br>
+                <input type="submit" class="submit_btn">
+            </form>
             <div class="container">
-                <div style="flex: 1;">
-                    <h1 style=" max-height: 20px;">Wiedzmin</h1>
-                    <h2>RPG</h2>
+                <div class="game">
+                    <div style="flex: 1;">
+                        <h1 style=" max-height: 20px;">Wiedzmin</h1>
+                        <h2>RPG</h2>
+                    </div>
+    
+                    <div style="flex: 1; max-width: fit-content; max-height: fit-content;">
+                        <p>Rok wydania: 2015</p>
+                        <p>Ocena: 10</p>
+    
+                    </div>
+                </div>
+                <div class="game">
+                    <div style="flex: 1;">
+                        <h1 style=" max-height: 20px;">Wiedzmin</h1>
+                        <h2>RPG</h2>
+                    </div>
+    
+                    <div style="flex: 1; max-width: fit-content; max-height: fit-content;">
+                        <p>Rok wydania: 2015</p>
+                        <p>Ocena: 10</p>
+    
+                    </div>
+                </div>
+                <div class="game">
+                    <div style="flex: 1;">
+                        <h1 style=" max-height: 20px;">Wiedzmin</h1>
+                        <h2>RPG</h2>
+                    </div>
+    
+                    <div style="flex: 1; max-width: fit-content; max-height: fit-content;">
+                        <p>Rok wydania: 2015</p>
+                        <p>Ocena: 10</p>
+    
+                    </div>
                 </div>
 
-                <div style="flex: 1; max-width: fit-content; max-height: fit-content;">
-                    <p>Rok wydania: 2015</p>
-                    <p>Ocena: 10</p>
-
-                </div>
             </div>
 
         </main>
